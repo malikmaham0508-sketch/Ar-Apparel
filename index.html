@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>AR Native Style App</title>
+    <style>
+        body { margin: 0; background: #1a1a1a; color: white; font-family: sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; }
+        #camera-preview { position: fixed; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: none; }
+        #ui-overlay { z-index: 10; text-align: center; }
+        .btn-launch { padding: 20px 40px; font-size: 20px; background: #007bff; color: white; border: none; border-radius: 50px; }
+    </style>
+</head>
+<body>
+
+    <video id="camera-preview" autoplay playsinline muted></video>
+
+    <div id="ui-overlay">
+        <h1>AR Apparel App</h1>
+        <p>Permissions required for AR Fit</p>
+        <button class="btn-launch" onclick="openApp()">LAUNCH CAMERA</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
